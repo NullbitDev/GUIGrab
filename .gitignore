@@ -1,0 +1,32 @@
+# Build outputs & installers
+bin/
+obj/
+publish/
+dist/
+*.exe
+*.dll
+*.zip
+*.7z
+*.pdb
+*.user
+*.suo
+*.cache
+
+# IDE & editor state
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local staging / scratch
+*.wav
+*.tmp
+selftest*/
+GUIGrab-GitHub-Upload/
+GUIGrab_1.0.0/
